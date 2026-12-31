@@ -1,0 +1,28 @@
+# The options page of the launcher. One line each: section | key | kind | group | title | sentence
+# kind: onoff, pick value=label; value=label, number min max, text max.
+# An option whose key is not in the installed aimp.ini is not shown: a line may be here before its feature is.
+general | name | text 23 | You two | Your name | Your friend sees this name.
+net | map_keeps_running | onoff | You two | The map does not pause the game | Enemies can find you while you look at the map. Set it the same on both PCs.
+net | pause_sync | onoff | You two | Pause together | The pause menu on one PC pauses both games. Set it the same on both PCs.
+net | device_in_use | onoff | You two | One player at a device | While your friend uses a terminal or a lever, your press on it does nothing.
+net | wait_for_friend | pick 1=At a new level; 2=Also when a friend joins; 0=Never | You two | Wait for the friend | The host's world stands still until your friend has loaded too.
+net | own_items | onoff | You two | Everyone keeps their own items | When you go on from an earlier evening, each of you has their own ammunition and materials again.
+net | spectate | onoff | When somebody dies | Go down instead of dying | You watch your friend until they bring you back. Set it the same on both PCs.
+net | spectate_station | onoff | When somebody dies | Come back at a save station | When your friend uses a save station, you stand up there. Set it the same on both PCs.
+net | spectate_return_s | number 0 600 | When somebody dies | Come back by yourself after | Seconds until you stand up beside your friend without a save station. 0 = never: use a station, or Ctrl+F9. Set it the same on both PCs.
+net | friend_comes_back | onoff | When somebody dies | Rejoin without a restart | If you are thrown out as the friend, your game goes back to the host by itself.
+render | partner_marker | onoff | On your screen | Marker above your friend | A small, faint sign that shows through walls. The game is scarier without it.
+render | partner_marker_min_m | number 0 200 | On your screen | Show the marker from | Metres between you before the marker appears.
+render | hud_notices | onoff | On your screen | Messages at the bottom | A line of text when one of you is down or reconnecting.
+general | console | onoff | On your screen | Status window | A small window beside the game shows the connection. Closing it closes the game.
+game | skip_intro | onoff | On your screen | Skip the logo films | The game starts without the company logos.
+spawn | remote_gait | onoff | How your friend looks | Walks like a person | Real steps and swinging arms. Switch it off if your friend's walk looks wrong.
+spawn | remote_life | pick 63=On; 0=Off | How your friend looks | Small movements | Your friend sways a little when standing and steps round when turning. New.
+spawn | remote_device_body | pick terminals, vents, ventout=Terminals and vents; all=Everywhere, not finished; 0=Off | How your friend looks | Whole-body movements | Your friend leans over keyboards and climbs into vents with the whole body.
+net | copy_drive | pick position=Real position; input=Repeated steps | How your friend looks | Movement follows | Choose "Repeated steps" only if your friend gets stuck or is dragged through things.
+spawn | locker_sound | pick authored=The game's own; strongbox=Metal door; latch=Small latch | How your friend looks | Sound of lockers | What you hear when your friend climbs into a locker.
+spawn | alien | onoff | Enemies (the host decides) | Alien in mission 4 | The Alien comes in about 30 seconds after your friend. Without this, mission 4 has none.
+spawn | second_alien | onoff | Enemies (the host decides) | A second Alien | It hunts whoever the first one is not after, in missions 3, 4 and 6.
+net | script_damage | onoff | Enemies (the host decides) | Steam and fire hurt the friend | Off: only the host is hurt by them.
+share | saves | onoff | Files | Keep saves of your games together | Copies on both PCs, so that either of you can host the next evening.
+share | logs | onoff | Files | Swap logs with your friend | Each PC gets the other's log, to find faults. The logs hold Steam ids and folder names.

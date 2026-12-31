@@ -1,0 +1,39 @@
+name: Bug report
+description: Something went wrong in co-op
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: Shown in Alien Company. Both PCs need the same one.
+      placeholder: "0.10.40"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Who saw it?
+      options:
+        - The host
+        - The friend who joined
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Mission or place
+      placeholder: Mission 5, medical
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did each of you see, and what should have happened? Roughly what time was it?
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Bug report files
+      description: In Alien Company, click "Make a bug report" on both PCs and drag both zips here. Steam IDs, names and PC names are removed from them. Please don't attach saves or raw log files.

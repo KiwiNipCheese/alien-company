@@ -1,0 +1,100 @@
+{
+  "BSP_LV426_PT01": {"sha256": "eb9fdbf197308941f6e43cde7bd1712024011a16967a4819c71f2fb49076ed77", "scenes": [
+    {"composite": "73750951", "scene": "FF8F563B", "name": "LV426_Explosive/ANIM_PlaceExplosive", "players": ["76F22970"]}]},
+  "BSP_LV426_PT02": {"sha256": "0f965428584a3be1d119669de0c653cb06c857f0e6b7260c128e7fcac02bb340", "scenes": [
+    {"composite": "1AE88077", "scene": "2A78FE1B", "name": "M13_Pt02/DisableBeacon", "players": ["72D8A68C"]},
+    {"composite": "1AE88077", "scene": "04AAF9F0", "name": "M13_Pt02/m13_pt2_scene_1", "players": ["72D8A68C"]}]},
+  "BSP_TORRENS": {"sha256": "71451758042ae61e0f7f2f6a7c1565992a6b2bbf510c068e15aa43c4fdb933e5", "scenes": [
+    {"composite": "1F30303E", "scene": "084A134E", "name": "Bunk_Room/PlyrGetChanged", "players": ["27E983FD"]},
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "469108D2", "scene": "9A5D93A0", "name": "M01_Pt01/ANIM_WakingSequence", "players": ["17A200BE"]},
+    {"composite": "571EC324", "scene": "F63A571E", "name": "M34_Pt01/ANIM_PlayerFinalScene", "players": ["A4FAFDE3"]}]},
+  "ENG_ALIEN_NEST": {"sha256": "144f2206d9522f1168241372c414572b5bd5e907d96dac9aab4c9d76d139cd3d", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "A493A82B", "scene": "3CE2272D", "name": "Wall_Generator/Pushbutton", "players": ["66784275"]}]},
+  "ENG_REACTORCORE": {"sha256": "ba7395df070dfeb4890cc409561de9be24ffeea305a73b6dc20bdd273e727a04", "scenes": [
+    {"composite": "2DEAB6BF", "scene": "2FBBC98E", "name": "IL3_section/CAGEAnimation_1", "players": ["95A379D1"]},
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "404EA802", "scene": "809D80DA", "name": "M25_Pt03/CAGEAnimation_M25_Scene01", "players": ["383E4BD3"]},
+    {"composite": "1A410713", "scene": "055E8B03", "name": "Power_Generator_Control/Pushbutton", "players": ["ACC316F8"]}]},
+  "ENG_TOWPLATFORM": {"sha256": "780b92b8219e407459868fa9556a8dcd80913542761f04c75a8a65cda10522e5", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "A579B9AD", "scene": "446FBED7", "name": "M33_Pt01/M33_SC03", "players": ["953CC0F1"]},
+    {"composite": "A579B9AD", "scene": "6AB9FC3A", "name": "M33_Pt01/M33_Scene29__", "players": ["13F53871"]},
+    {"composite": "68C5D6D8", "scene": "17A52A19", "name": "Self_Destruct_Module_01/SD_LID_INTRO", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "61A19865", "name": "Self_Destruct_Module_01/SD_Player", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "DA68F5AE", "name": "Self_Destruct_Module_01/SD_Player_1", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "7E308821", "name": "Self_Destruct_Module_01/SD_Player_2", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "07F06BE1", "name": "Self_Destruct_Module_01/SD_Player_3", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "CBDA5D3B", "name": "Self_Destruct_Module_01/SD_ROD_LEFT_BOT", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "822C31F2", "name": "Self_Destruct_Module_01/SD_ROD_LEFT_TOP", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "480C7570", "name": "Self_Destruct_Module_01/SD_ROD_RIGHT_BOT", "players": ["24EDB3E5"]},
+    {"composite": "68C5D6D8", "scene": "445A8259", "name": "Self_Destruct_Module_01/SD_ROD_RIGHT_TOP", "players": ["24EDB3E5"]},
+    {"composite": "96B8F87A", "scene": "3641EFB7", "name": "SuitCupboard/CAGEAnimation_1", "players": ["9331A3B5"]},
+    {"composite": "96B8F87A", "scene": "9ED70214", "name": "SuitCupboard/CAGEAnimation_2", "players": ["9331A3B5"]}]},
+  "HAB_AIRPORT": {"sha256": "b200208b35cb3adb4a94eed22a4990e70ae750975ecbe56b8606fcc93582f162", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "054B0197", "scene": "AC2955A0", "name": "M04_Pt01/CAGEAnimation_1", "players": ["B8F3915D"]},
+    {"composite": "054B0197", "scene": "29CD8644", "name": "M04_Pt01/CAGEAnimation_axel_looter_KILL", "players": ["B8F3915D"]},
+    {"composite": "054B0197", "scene": "2EB4E8F4", "name": "M04_Pt01/CAGEAnimation_tunnel_fall", "players": ["9019F50D"]},
+    {"composite": "054B0197", "scene": "FA21243F", "name": "M04_Pt01/Push_Button_SCENE", "players": ["9D32BEE4"]},
+    {"composite": "054B0197", "scene": "CAB43633", "name": "M04_Pt01/crowbar_pickup", "players": ["8CCBD77A"]},
+    {"composite": "D53D2435", "scene": "F3241BFE", "name": "Shotgun_Corpse_Pickup/shotgunPickup", "players": ["3F2F70A8"]},
+    {"composite": "96B8F87A", "scene": "3641EFB7", "name": "SuitCupboard/CAGEAnimation_1", "players": ["9331A3B5"]},
+    {"composite": "96B8F87A", "scene": "9ED70214", "name": "SuitCupboard/CAGEAnimation_2", "players": ["9331A3B5"]},
+    {"composite": "A493A82B", "scene": "3CE2272D", "name": "Wall_Generator/Pushbutton", "players": ["66784275"]}]},
+  "HAB_CORPORATEPENT": {"sha256": "55958aea790da8c9e50a23997f6c8cee105bf2451b9c31896d0a0b024b33cf3a", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "1A410713", "scene": "055E8B03", "name": "Power_Generator_Control/Pushbutton", "players": ["ACC316F8"]},
+    {"composite": "36184030", "scene": "1C4EFCAD", "name": "Wall_Weapon_Scanner/player_drop_weapons", "players": ["3E71FBBD"]}]},
+  "HAB_SHOPPINGCENTRE": {"sha256": "cbfa91b2edda5cdc715ee72e803f5fe22243e0f0c332dbf74c975a5515aa9093", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "A493A82B", "scene": "3CE2272D", "name": "Wall_Generator/Pushbutton", "players": ["66784275"]}]},
+  "SCI_ANDROIDLAB": {"sha256": "76bb9e1ed5a7c9231e2998606c9f1807979cd16199c17dcea1924d587e07767f", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "623E541C", "scene": "97D0335D", "name": "Wall_L_Lift/CAGEAnimation_1", "players": ["0349B276"]}]},
+  "SCI_HOSPITALLOWER": {"sha256": "92248b53f1cbc990e269dd01cbfb2f8e9ad5fa9e64cf8fe74d25083d294dc296", "scenes": [
+    {"composite": "04715571", "scene": "C87CF37F", "name": "Cattleprod_Door_Pickup/CAGEAnimation_3", "players": ["8D2D9FC9"]},
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "4FC3D84F", "scene": "F6726223", "name": "M10_E3/CAGEAnimation_1", "players": ["38C6AD39"]},
+    {"composite": "4FC3D84F", "scene": "00613980", "name": "M10_E3/CAGEAnimation_2", "players": ["38C6AD39"]},
+    {"composite": "4FC3D84F", "scene": "B1AAD2B3", "name": "M10_E3/[M10]_EndSceneAlienCA", "players": ["A808FECA"]},
+    {"composite": "4FC3D84F", "scene": "F3C8AB13", "name": "M10_E3/[M10]_EndSceneTraversal_1", "players": ["38C6AD39"]},
+    {"composite": "4FC3D84F", "scene": "94FBDFDA", "name": "M10_E3/anim2", "players": ["38C6AD39"]},
+    {"composite": "1A410713", "scene": "055E8B03", "name": "Power_Generator_Control/Pushbutton", "players": ["ACC316F8"]}]},
+  "SCI_HOSPITALUPPER": {"sha256": "e081b8e2622ed8ff3ebf36c038189080d6f9703b6a93cdd532285a4e9fc6a1e7", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]}]},
+  "SCI_HUB": {"sha256": "af442e1c457c8dd7f921421fead17195566072d58d4c6647b2e46c53c6a6246a", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]}]},
+  "SOLACE": {"sha256": "e79af08a8ba9286c712ac32020c6c2beaa32ac3766fe66836409af92e2f4aa89", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "194C9838", "scene": "6F150300", "name": "M27_Pt03/CorridorDecompression", "players": ["F3A05096"]},
+    {"composite": "194C9838", "scene": "3A123B9F", "name": "M27_Pt03/INTRO_CAGEAnimation", "players": ["31CA1117"]},
+    {"composite": "194C9838", "scene": "3F503149", "name": "M27_Pt03/OUTRO_CAGEAnimation", "players": ["31CA1117"]},
+    {"composite": "AE8B763E", "scene": "98DF17F7", "name": "Power_InteractionHousing/Pushbutton", "players": ["2B57F05A"]}]},
+  "TECH_COMMS": {"sha256": "4e51d638315c56956ff3edca595eb65792988d7007e5bff3f025c306815a4efe", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "EE20B383", "scene": "64386F3A", "name": "M07_Pt1/CAGEAnimation_MotionTracker_pickup_1", "players": ["FD32F4C7"]},
+    {"composite": "EE20B383", "scene": "E296FDE0", "name": "M07_Pt1/M07_Scene01", "players": ["67BB1DB4"]},
+    {"composite": "96B8F87A", "scene": "3641EFB7", "name": "SuitCupboard/CAGEAnimation_1", "players": ["9331A3B5"]},
+    {"composite": "96B8F87A", "scene": "9ED70214", "name": "SuitCupboard/CAGEAnimation_2", "players": ["9331A3B5"]}]},
+  "TECH_HUB": {"sha256": "aa75ae18e1dff681c9c643c96fae178d2db377de8e2e812cca54e05cf55f122c", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "2A51375D", "scene": "F799D271", "name": "M06_Pt02/CAGEAnim_BlackboxScene", "players": ["2FCD38E6"]},
+    {"composite": "2A51375D", "scene": "8DDF41B7", "name": "M06_Pt02/CAGEAnimation_1", "players": ["BA637DFB"]},
+    {"composite": "36184030", "scene": "1C4EFCAD", "name": "Wall_Weapon_Scanner/player_drop_weapons", "players": ["3E71FBBD"]},
+    {"composite": "ADED877A", "scene": "76A438F3", "name": "hacking_tool/CAGEAnimation_2", "players": ["B0308C5C"]}]},
+  "TECH_MUTHRCORE": {"sha256": "398c4392ec98e55449bedf779dec0c8ef811435fe7065f3250761ad5a543ea45", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "B2632A3D", "scene": "51001F9D", "name": "M22_Pt01/CAGEAnimation_1", "players": ["6B22168F"]},
+    {"composite": "36184030", "scene": "1C4EFCAD", "name": "Wall_Weapon_Scanner/player_drop_weapons", "players": ["3E71FBBD"]}]},
+  "TECH_RND": {"sha256": "175b316f4392e8a3206175c6b35a1f47da76c12af5ffa5051a14d437867feb53", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]}]},
+  "TECH_RND_HZDLAB": {"sha256": "7140ca2b9d1125d506d2dcc21714ad026e8ebcac9f2201ce5561774c3f74a39d", "scenes": [
+    {"composite": "5B1EE452", "scene": "F730A028", "name": "Lever_2/AllAnims", "players": ["BACD9525"]},
+    {"composite": "661CA792", "scene": "CC3A334B", "name": "Motion_tracker_pickup/CAGEAnimation_MotionTracker_pickup", "players": ["2F2B3BF5"]},
+    {"composite": "96B8F87A", "scene": "3641EFB7", "name": "SuitCupboard/CAGEAnimation_1", "players": ["9331A3B5"]},
+    {"composite": "96B8F87A", "scene": "9ED70214", "name": "SuitCupboard/CAGEAnimation_2", "players": ["9331A3B5"]},
+    {"composite": "C06F5A2F", "scene": "4FB5DDD4", "name": "m14_sc06/scene06", "players": ["409C8EC7"]},
+    {"composite": "7290E106", "scene": "4D76FFD7", "name": "m14_sc07/scene07", "players": ["2FAA8384"]}]}
+}

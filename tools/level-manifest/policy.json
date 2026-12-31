@@ -1,0 +1,90 @@
+{
+  "_comment": "What COMMANDS.PAK cannot say (emit_cpp.py). canonical/accepted: archive digests with identical authored IDs (default: the generated archive only). session: a connected session may run in this level. alienCandidate/alienEntry: character labels (or null for none) overriding the scored rule (emit_cpp.py choose_alien: the front-stage Xenomorph the level's script spawns and hands to the Alien AI director; cinematic, scripted-sequence and backstage-only Aliens excluded; entry = the candidate's own placed transform). _alienWhy: the reason, shown in build/alien-choice.txt. The per-level picks and their confidence: build/alien-choice.txt after run_all.ps1.",
+  "TECH_COMMS": {
+    "_why": "Retail 42fd34d7 is canonical (door epoch, load identity). 4e51d638 is the append-only Taylor package from tools/character-assets; generated from it, every table equals the retail-pinned catalogs (test_level_manifest). Candidate: M07's own Xenomorph (spawn flag free at CHSV01). Entry: M30's reception Xenomorph_NPC_3 next to the CHSV01 arrival.",
+    "canonical": "42fd34d7faf7ea9a22b961d7c6a0c12700fa90327ca1f796f445cc958ecbdd3a",
+    "accepted": [
+      "42fd34d7faf7ea9a22b961d7c6a0c12700fa90327ca1f796f445cc958ecbdd3a",
+      "4e51d638315c56956ff3edca595eb65792988d7007e5bff3f025c306815a4efe"
+    ],
+    "session": true,
+    "alienCandidate": "MISSIONS_Comms_2 / M07_Pt1 / Xenomorph_NPC_1 / NPC_Logic_1 / NPC_LOGIC_DUDE",
+    "alienEntry": "MISSIONS_Comms_2 / M30_Pt01 / Xenomorph_NPC_3 / NPC_Logic_1 / NPC_LOGIC_DUDE"
+  },
+  "TECH_HUB": {
+    "_why": "Candidate: scored (M06_Pt02 Xenomorph_NPC_1, the lobby hunter M06 hands to the director). Entry: M06_AlienReveal_1's spawn point (55.69, 18.54, -9.39), about 10 m from Spawn_FromComms where CHSV players arrive (the alien_clear_m gate covers that distance); the candidate's own spot (33.5, 19.3, 4.7) is about 18 m away in the lobby. The reveal Alien itself is a cutscene actor (Cutscenes\\M06_AlienReveal) and is never spawned by the mod.",
+    "alienEntry": "ENVIRONMENT_TechHub_1 / Tech_Support_2 / M06_AlienReveal_1 / Alien / NPC_Logic_1 / NPC_LOGIC_DUDE",
+    "_alienWhy": "The scored lobby hunter (M06_Pt02 Xenomorph_NPC_1) is already live when a carried session arrives from TECH_COMMS, so the mod's spawn is refused (authored_actor_not_inactive). The reveal Alien at the entry is inactive there and passed level_carry.",
+    "alienCandidate": "ENVIRONMENT_TechHub_1 / Tech_Support_2 / M06_AlienReveal_1 / Alien / NPC_Logic_1 / NPC_LOGIC_DUDE",
+    "_session": "Session level: reached from TECH_COMMS by a carried level transition ([net] level_transition = carry, twin scenario level_carry).",
+    "session": true
+  },
+  "SCI_HUB": {
+    "_session": "Session level: TECH_HUB's exit Production\\SCI_Hub (M08) is carried instead of ending co-op ([net] level_transition = image or carry). Every table materializes within active_level's capacities (66 doors, 32 hiding paths, 9 arrivals). No Alien candidate: the scored rule finds only the two BackstageAlien instances (backstage-only), so the mod spawns none here; the level's own Aliens are bound by generic NPC sync. Not yet run on the twins.",
+    "session": true
+  },
+  "SCI_HOSPITALUPPER": {
+    "_session": "Session level: reached from SCI_HUB (Production\\SCI_HospitalUpper, M09). Every table materializes (101 doors, 20 pickups, 82 hiding paths). Alien: the scored pick M09_Pt02 Xenomorph_NPC_1 (medium confidence). Not yet run on the twins.",
+    "session": true
+  },
+  "TECH_RND": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "TECH_RND_HZDLAB": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "TECH_MUTHRCORE": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "HAB_AIRPORT": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "HAB_CORPORATEPENT": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "HAB_SHOPPINGCENTRE": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "SCI_HOSPITALLOWER": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "SCI_ANDROIDLAB": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "ENG_REACTORCORE": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "ENG_ALIEN_NEST": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "ENG_TOWPLATFORM": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "SOLACE": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "BSP_TORRENS": {
+    "_session": "Session level: an exit into a level outside co-op left its player locked on a faded-out screen. Generated tables only; twin scenario level_tour_rest looks at it.",
+    "session": true
+  },
+  "BSP_LV426_PT01": {
+    "_session": "Session level. Its script asks for THE_PLAYER twice in one load (EntryPoint.finished_loading and MissionStarted both reach SPACESUIT_PLAYER_1.spawn_npc); that is one world, not two (player_swap_policy.h).",
+    "session": true
+  },
+  "BSP_LV426_PT02": {
+    "_session": "Session level, as BSP_LV426_PT01.",
+    "session": true
+  }
+}

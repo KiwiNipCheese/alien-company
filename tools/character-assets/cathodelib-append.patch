@@ -1,0 +1,16 @@
+--- a/CathodeLib/Scripts/CATHODE/Commands/Parsers/CommandsPAK.cs
++++ b/CathodeLib/Scripts/CATHODE/Commands/Parsers/CommandsPAK.cs
+@@ -501 +501 @@
+-        public static void Write(ShortGuid[] EntryPoints, List<Composite> Entries, out byte[] content, EnvironmentAnimations envAnims, CollisionMaps colMaps, RenderableElements reds)
++        public static void Write(ShortGuid[] EntryPoints, List<Composite> Entries, out byte[] content, EnvironmentAnimations envAnims, CollisionMaps colMaps, RenderableElements reds, byte[] preservedPrefix = null)
+@@ -566,5 +566,6 @@
+             using (MemoryStream stream = new MemoryStream())
+             {
++                if (preservedPrefix != null) stream.Write(preservedPrefix, 0, preservedPrefix.Length);
+                 using (BinaryWriter writer = new BinaryWriter(stream))
+                 {
+-                    writer.BaseStream.SetLength(0);
++                    if (preservedPrefix == null) writer.BaseStream.SetLength(0);
+@@ -1070 +1071 @@
+-                    writer.BaseStream.Position = 12;
++                    writer.BaseStream.Position = (preservedPrefix == null ? 0 : preservedPrefix.Length) + 12;

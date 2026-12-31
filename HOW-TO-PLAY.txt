@@ -1,0 +1,383 @@
+ALIEN: ISOLATION MULTIPLAYER  --  v0.10.40
+=============================================
+
+Two players in the campaign of the retail game. Each of you sees the other as
+an in-game character. The host's game runs the world: the Working Joes, the
+other people, the Alien, the doors and the story. The friend's game follows it.
+
+This is a beta. It has been tested a lot on one PC running two copies of the
+game, and only in a few sessions between two real PCs. Read "LIMITS" before you
+start.
+
+
+WHAT YOU NEED
+-------------
+
+  * Both: Alien: Isolation on Steam, and each other in your Steam friends.
+  * Both: the SAME version of this mod.
+  * The HOST: a campaign save. Co-op starts from the host's newest one; the
+    friend does not need any, the host's game sends it when they connect.
+    To start at an unlocked mission instead, set "checkpoint = MSSV04" under
+    [net] in the host's aimp.ini (MSSV04 = mission 4, and so on).
+    To start a new game together, see "A NEW GAME TOGETHER" below.
+    Best tested: mission 4, "Seegson Communications".
+  * About 1.5 GB free on the game's drive while the launcher makes the
+    character model; it keeps about 150 MB of that.
+
+
+INSTALL (both of you)
+---------------------
+
+  1. Close Alien: Isolation.
+  2. Unpack the whole zip into a folder of its own.
+  3. Double-click "Alien Company.exe" and press Install. That is all.
+
+  Installing also makes your friend's character model, Taylor, from your own
+  game files. It takes a few minutes the first time. Each PC needs its own: it
+  decides what YOU see.
+
+  The same window has Play together, Join a friend, Play alone, the mission to
+  start at, the options and a bug report. If it does not open, the .bat files
+  in the folder "files" do the same: Install.bat, Together.bat, Solo.bat,
+  Uninstall.bat.
+
+
+PLAY
+----
+
+  Nobody has to choose who hosts: whoever starts the game from Steam is the
+  host, and whoever comes in with "Join Game" is the friend. It is decided anew
+  at every start.
+
+  HOST
+    1. Start Alien: Isolation from Steam and load the save you want yourself
+       (Continue or Load Game).
+    2. Let your friend join when you stand in the level. If the friend joins
+       before you have pressed a key at the title screen and loaded a save, the
+       mod picks the save, and that can be the older one of your two.
+
+  FRIEND
+    Keep the game CLOSED. In your Steam friends list, right-click the host and
+    choose "Join Game". Steam starts the game and connects it. Your own
+    campaign saves are not changed by this. If your game was open already, the
+    screen tells you to close it first; then click "Join Game" again.
+
+  The friend's game then loads the host's world and they appear beside the
+  host. That takes about half a minute. If it takes longer, the friend's screen
+  says what it waits for. If "waiting for the world to load" stays there for
+  more than two minutes, close the friend's game and join again.
+
+  A NEW GAME TOGETHER
+    BEFORE YOU START: the game will warn that your current campaign is
+    overwritten. That is true for the HOST's own saves. The launcher copies
+    them when you install and each time you open it, so open it once before
+    you begin: you can go back to them on its page "Saves".
+    1. HOST: start the game, then Play Game > Alien: Isolation >
+       Start Game > the difficulty. Do this BEFORE the friend joins.
+    2. FRIEND: keep the game closed, then "Join Game" on the host.
+    3. The friend waits in the menu; the screen says why. Only the host sees
+       the two opening films (they can be skipped) and wakes up.
+    4. When the host can walk, the host's game stands still until the friend
+       has loaded. Then you stand side by side. (Enter goes on without them.)
+    5. After the flight to Sevastopol the friend's screen stays dark for about
+       half a minute. That is normal.
+    If the friend was too early, the host's old save loads by itself and no new
+    game can be started. Both of you quit with "Quit Game" and begin again, the
+    host first.
+
+  A small status window opens next to the game and shows whether the two of
+  you are connected. Leave it open: closing it closes the game.
+
+  To play normal single player: "Play alone" in the window. "Play together"
+  turns co-op on again. To remove everything: Uninstall.
+
+
+WHAT HAPPENS WHEN...
+--------------------
+
+  ONE OF YOU DIES
+    You go down and watch the other player through their camera. When they use
+    a save station, you stand up there with half your health and the host's
+    game saves. There is no timer: if no station is near, either of you
+    presses Ctrl+F9 and you stand up beside the other one.
+    Nothing restarts. If BOTH of you are down, it is game over: the host's
+    last save loads by itself and the friend waits and joins beside them. That
+    takes about 25 seconds; leave both games alone meanwhile. The Alien
+    pulling you out of a locker downs you too. If the friend dies of anything
+    else while inside a locker, the friend's game restarts and joins again.
+    The story's own "you failed" ending (an innocent person was killed) is a
+    game over like any other: the host's last save loads and the friend joins
+    beside them.
+    Lockers are not safe for either of you: Joes and the Alien can pull both
+    players out.
+
+  THE HOST IS DOWN OR DIES WHILE THE FRIEND IS GONE
+    The host's game never restarts for this. If the friend drops out while the
+    host is down, the host stands up where they fell and cannot be hurt for 10
+    seconds. If the host then dies alone, their last save loads in the running
+    game, and the friend can join it there.
+
+  YOU REACH THE END OF A LEVEL
+    Either of you can take the lift or the transit. Both games load the next
+    level at the same time, and the friend appears beside the host. Whoever is
+    first waits for the other; the host can press Enter to go on without
+    waiting. Finish what you are doing first: the other player is taken along.
+    Going back to a level you have already been in can take up to 30 seconds.
+    You see the new level while the other game is still loading; you can walk
+    once both of you are there.
+    You can leave while an enemy holds one of you. The grab ends first.
+
+  YOU COME TO MARLOW'S CELL (MISSION 9, "THE BEACON")
+    Still being tried out: you play Marlow's story on LV-426 together. Each of
+    you sees the other as Meeks, one of the crew, in a space suit. There is no
+    save station out there; when both of you go down, you start that part
+    again. If one of you gets stuck: the host sets "flashback = 0" in aimp.ini,
+    on BOTH PCs, and loads the save from before Marlow's cell. Then the host
+    plays that part alone, and the friend joins again afterwards.
+
+  YOU CHANGE CLOTHES OR A SPACE SUIT
+    Both of you change. That takes about 4 to 5 seconds.
+
+  BOTH OF YOU USE THE SAME SAVE STATION
+    One player at a device at a time. While your friend is at a save station,
+    terminal, keypad, Rewire box or lever, your press does nothing and the
+    screen says "Your friend is using this." It is free as soon as they let go.
+    After a use the station says "please wait" for about a minute and a half,
+    as in the normal game.
+
+  A CUTSCENE OR STORY SCENE STARTS
+    In mission 4, whichever of you starts it, you both see it, and if you are
+    far apart the one who is far away is brought to it. The same goes for the
+    fall and the blow with the wrench in mission 2, and for the hacking tool
+    breaking. Either of you can skip a video for both. In the other missions
+    some scenes start only when the HOST walks up to them: if the friend gets
+    there and nothing happens, let the host go first.
+
+  SOMEBODY PAUSES
+    The pause menu pauses both games. It is the only safe place.
+
+  SOMEBODY OPENS THE MAP
+    The world goes on. Enemies can find and grab you while you look at it, and
+    the map closes when you are hit. The question whether to overwrite a save
+    does not stop the world either. If you want the map to pause both games
+    again, set "map_keeps_running = 0" under [net] in aimp.ini, on BOTH PCs.
+
+  SOMEBODY PLAYS A RECORDING
+    At a terminal or on a recorder, the other player hears it too, wherever
+    they are, with the subtitles. If you are listening to one of your own,
+    yours goes on. The log goes only into the archive of the one who played it.
+    Please tell us if it is too loud or too quiet. To turn it off, set
+    "share_recordings = 0" under [net] in aimp.ini.
+
+  THE HOST LOADS A SAVE
+    The friend is dropped for a moment and joins the loaded game by itself.
+
+  SOMETHING STOPS WORKING
+    The mod starts that part again by itself after a moment: a door, the
+    enemies, hiding. Small differences between the two games are normal.
+
+  THE FRIEND'S GAME CRASHES OR IS CLOSED
+    The host keeps playing, and the friend's character goes after about 20
+    seconds. The friend joins again the usual way
+    ("Join Game" in Steam) and arrives beside the host, with their own
+    items, in the world as it is right now. That takes about a minute.
+    If only the connection or something in the mod breaks, the friend's game
+    stays open and goes back to the host by itself.
+
+  THE HOST CLOSES THE GAME
+    The session ends. The friend's game notices about a minute later, stays
+    open and waits for the host to come back. Close it too if you are done.
+
+  EITHER OF YOU GOES BACK TO THE MAIN MENU
+    Both of you can. The host can load a save from the menu, also after the
+    credits. The friend leaves their game open and is back in a few seconds
+    after that. If not, they close it and join the usual way. A friend who goes
+    back to the main menu has left: they can play and save their own campaign
+    there. To join the host again they close the game and use "Join Game" in
+    Steam.
+
+  Press F10 in the game to cancel an automatic restart.
+
+
+YOUR SAVES
+----------
+
+  "Alien Company.exe" copies your campaign saves when you install, when you
+  open it and when you start the game from it. If you only ever start the game
+  from Steam, open the launcher now and then. The copies are in your Documents,
+  under Alien Company, Save backups: the first one, from when you first
+  installed this version or a later one, is always kept, and the newest 20.
+
+  The page "Saves" lists these copies and the newest saves of your games
+  together, whoever was the host. "Use this save" makes it the one the game's
+  "Continue" loads. What you have now is copied first. Close the game before
+  you do it. If Steam asks which saves to keep, choose the ones on this PC.
+
+  The friend's game never writes its Steam Cloud saves while connected, so
+  joining cannot overwrite the friend's own campaign. It also means the friend
+  keeps no progress of their own from a co-op game. The host saves as normal.
+
+
+WHAT IS SHARED
+--------------
+
+  * Doors, switches, hacking, Rewire boxes, keycards and door tools: what one
+    of you opens or finds counts for both.
+  * Door jacks, wall cranks, wall buttons and levers, fuse boxes, standalone
+    hacking panels, cut-open vents and the floor sweeper: one of you uses it,
+    it happens in both games. You see the other player's jack, crank and
+    levers move with them.
+  * Weapons, the motion tracker and blueprints: when one of you gets one, you
+    both have it. The ammo in it is your own.
+    Your friend is on your motion tracker as an amber ring with a dot in it
+    while they move. The tracker never beeps for them; the
+    white dots are everything else. To have it as in the original game, set
+    "tracker_partner = show" under [spawn] in aimp.ini.
+  * Objectives and the story, whichever of you moves them on. Story items
+    (the hacking tool, the cutting torch) only need to be picked up once.
+    In Research and Development each of you can pull one of the two levers.
+  * Every enemy. Joes, people and the Alien see, hear, hunt, grab and kill
+    either of you, and you both see it happen.
+    When a Joe holds your friend, strike it with a melee weapon or shoot it
+    with the revolver, the shotgun or the bolt gun. The Joe lets go.
+  * Flares, noisemakers, healing, melee, shots, the torch, crouching, vents,
+    ladders and hiding in lockers are shown to the other player.
+
+  NOT shared: ammo, crafting parts, medkits, throwables and health. Each of you
+  picks up your own copy of things lying around.
+
+
+FOR THE TWO OF YOU
+------------------
+
+  Mark a spot      Look at it and press T, the mouse wheel or D-pad up. Both of
+                   you see the mark for six seconds, with the distance, also
+                   through walls and on the motion tracker. On an enemy the
+                   mark goes with it. Enemies hear nothing of it.
+  Give something   Stand close, look at your friend and press G, or hold the use
+                   button on a pad. It gives the item in your hand, spare
+                   ammunition for the weapon in your hand, or crafting parts
+                   when your hand is empty. What they cannot carry stays with
+                   you.
+
+  Both of you need these switched on, as they are after the installation
+  (ping and give_items under [net] in aimp.ini).
+
+
+KEYS THAT HELP WHEN YOU ARE STUCK
+---------------------------------
+
+  Hold Ctrl and press the F key. Both of you have them, in every level. A line
+  on the screen says what happened, or why it did not.
+
+    Ctrl+F5   Go to your friend.
+    Ctrl+F6   Bring your friend to you.
+    Ctrl+F7   Fly through walls. Press it again to stand on the floor below you.
+              Move with W A S D: you fly where you look. Space is up, C is
+              down, Shift is fast. On a pad: left stick, A up, B down, RB fast.
+              Falling does not hurt you while you fly.
+    Ctrl+F8   Back to the last place where you stood safely. Press it again
+              within a few seconds to go further back.
+    Ctrl+F9   Full health. If one of you is down, that player gets up beside
+              the other one.
+
+  They do nothing in a menu, in a scene, in a locker or while something holds
+  you: wait until it is over and press again. Outside the walls the game may
+  show holes and black parts. That is normal, fly back in or press Ctrl+F8.
+  Flying past a door or a story moment can leave it out: use the keys to get
+  free, not to skip ahead.
+  To turn them off, set player_keys = 0 under [debug] in aimp.ini.
+
+
+IF THE OTHER PLAYER MOVES STRANGELY
+-----------------------------------
+
+  The other player walks and sprints with whole-body animations. If they look
+  wrong, close the game, open aimp.ini in the game's folder and change
+  "remote_gait = 1" to "remote_gait = 0". That only changes what YOU see.
+  Please tell us where it looked wrong: stairs, turns, a hit?
+
+  The same goes for terminals and for climbing into and out of wall
+  vents. To turn only that off, change the line "remote_device_body = ..." to
+  "remote_device_body = 0". The other player also keeps walking while they
+  reload or light a flare.
+
+  Their body follows their real position. If they get stuck or are dragged
+  through something, close both games, open aimp.ini in the game's folder and
+  change "copy_drive = position" to "copy_drive = input". Please tell us where
+  it happened.
+
+
+LIMITS
+------
+
+  * Missions: the whole campaign is open to two players. Missions 2 to 10 have
+    been played by two people. Missions 11 to 18 have only been tried in
+    automated tests, and only in parts: expect things to go wrong there, and
+    save often. The survivor and challenge maps have no co-op.
+  * In some rooms a door locks behind the
+    first player and opens only from the inside: if that player goes down in
+    there, nobody gets in any more and the host has to load an older save. Go
+    in TOGETHER and save before: the start of mission 2, the lobby and the
+    lockdown in mission 3, Dr. Kuhlman's ward in mission 5, the power plant in
+    mission 6, the lab's ladder in mission 10 (both down before the power lever
+    is pulled), the Marshals' office in mission 11.
+  * The LAST mission: whoever is behind is brought along where the way shuts.
+    Two real people have not played it from start to end yet, so save when you
+    can. The 90 seconds from the small lift to the trolley kill nobody while
+    two play.
+  * The very last scene: a button one of you presses in time counts for both.
+    If you are both late, you start that part again together. The film and the
+    credits run for both of you; after them the friend closes the game before
+    playing together again.
+  * The last mission's first ladder: for whoever goes second, CLIMB can blink
+    on and off. Press while it shows, or take a step back and forward again.
+  * Mission 12: in Samuels's room the door shuts behind you. A partner who is
+    in a locker, down or at a terminal at that moment stays outside: Ctrl+F5
+    brings you together. Do not let the time in that room run out.
+  * Marlow's story on LV-426 (mission 9) is still being tried out: see "YOU
+    COME TO MARLOW'S CELL" above.
+  * You see and hear the other player climb in and out of lockers, and see it
+    when a Joe or the Alien pulls them out. Please tell us if a sound
+    of a locker, crank or lever is missing, too loud or in the wrong place.
+  * Lifts work for both of you, together or alone. If a lift ever stays shut
+    with one of you inside, the host loads the last save from the pause menu;
+    the friend's game restarts and joins again by itself.
+  * If a device does nothing for the other player, both use it, or let the
+    host go first. Please tell us which one it was.
+  * While your friend puts a new canister into the cutting tool (missions 10
+    and 14), you see their hands move but not the tool.
+  * Thrown items can come to rest a few metres apart in the two games. They
+    work where the one who threw them sees them.
+  * The tense music and some of the Alien's decisions about when to back off
+    follow the host only.
+  * In mission 4 there is no Alien unless the host brings one in: "alien = 1"
+    under [spawn] in the host's aimp.ini. It comes about 30 seconds after the
+    friend joins.
+  * A second Alien, for the brave: "second_alien = 1" under [spawn] in the
+    host's aimp.ini. It works in Mission 3 "Encounters" (the way back through
+    the lobby), Mission 4 "Seegson Communications" (the way back) and Mission 6
+    "Outbreak" (the hospital), while the story's own Alien is about, and
+    nowhere else. It stays out of films, story scenes, lifts and your saves.
+  * An Alien where the story has none: "alien_everywhere = 1" under [spawn] in
+    the host's aimp.ini, from Mission 3 on. An experiment.
+  * Too easy with two? "coop_difficulty = 1", 2 or 3 under [spawn] in the
+    host's aimp.ini. It counts only while the friend is in the game.
+  * If a grab is under way while the host's save loads, the friend can stay
+    stuck in it. Close the friend's game then and join again.
+  * The other player is always Taylor. What you see is made on your own PC: if
+    they change from level to level, it is not finished: press Repair.
+
+  Something went wrong? "Make a bug report" in the launcher
+  puts one zip on your desktop: the logs of both games, without Steam ids and
+  names. It is not sent anywhere; give it to us yourself. Or by hand:
+  send aimp.log from the game's folder, and aimp-crash.txt
+  if it is there, from BOTH PCs if you can, before starting the game again.
+
+
+
+
+
+
+
+

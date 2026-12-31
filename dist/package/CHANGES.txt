@@ -1,0 +1,11 @@
+0.10.39
+
+  * While a level holds one of you still (the opening of a mission, the last moment at an exit), the other one keeps seeing that player where
+    they stand. Until now they froze until the level let go.
+  * What your partner works on moves with their hands: the lid, the DANGER panel and the rods of the self-destruct hatch, the levers of the
+    dish, the flamethrower off its stand, the cylinder of the lift.
+  * The lift part: the player who only watched is no longer pulled into the scene.
+  * Your partner lifts the motion tracker, the shotgun and the stun baton off their place, and the spools of a tape recorder turn while they listen.
+  * Taylor wears a space suit wherever the player does (white, and yellow in mission 2), with her face behind the glass. For this the character
+    models are made once more when you update; it takes about a minute.
+  * One thing to double-click: "Alien Company.exe". Install does everything and asks nothing. The other files are in the folder "files".

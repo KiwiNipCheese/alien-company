@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <CathodeDir>$(MSBuildThisFileDirectory)../door-manifest/bin/Debug/net10.0/</CathodeDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CathodeLib"><HintPath>$(CathodeDir)CathodeLib.dll</HintPath></Reference>
+    <Reference Include="K4os.Compression.LZ4"><HintPath>$(CathodeDir)K4os.Compression.LZ4.dll</HintPath></Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams"><HintPath>$(CathodeDir)K4os.Compression.LZ4.Streams.dll</HintPath></Reference>
+    <Reference Include="K4os.Hash.xxHash"><HintPath>$(CathodeDir)K4os.Hash.xxHash.dll</HintPath></Reference>
+    <Reference Include="Extensions.Data.xxHash"><HintPath>$(CathodeDir)Extensions.Data.xxHash.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
