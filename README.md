@@ -8,6 +8,10 @@ My friend and I wanted to play Alien: Isolation together, so now you can. Alien 
 
 Get the zip from the [latest release](../../releases/latest). Don't take the "Source code" files: they don't contain the mod.
 
+## Discord
+
+[Join the Discord](https://discord.gg/6WzDQnvuBp) to find someone to play with, ask for help or follow new versions.
+
 ## What it does
 
 - You see each other as real, animated characters: walking, crouching, climbing into vents, hiding in lockers, using terminals.
